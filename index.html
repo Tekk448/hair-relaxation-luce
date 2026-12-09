@@ -1,0 +1,1428 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="HAIR & RELAXATION LUCE。お気に入りのカフェで過ごすように、髪と心が整うプライベートサロン。">
+<title>HAIR & RELAXATION LUCE | 髪と心が整う場所</title>
+
+<style>
+/* =========================
+   COLOR & BASE
+========================= */
+:root {
+  --ivory: #f7f4ec;
+  --cream: #eee8dc;
+  --white: #fffdf8;
+  --brown: #594638;
+  --dark: #383b32;
+  --muted: #81796c;
+  --green: #56664d;
+  --green-dark: #3f5039;
+  --terracotta: #b87359;
+  --line: #ded7ca;
+  --shadow: 0 12px 35px rgba(67, 53, 39, .09);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family:
+    "Noto Sans JP",
+    "Yu Gothic",
+    "Hiragino Kaku Gothic ProN",
+    Meiryo,
+    sans-serif;
+  color: var(--dark);
+  background: var(--ivory);
+  line-height: 1.9;
+  letter-spacing: .045em;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.container {
+  width: min(1120px, calc(100% - 44px));
+  margin: 0 auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-label {
+  display: block;
+  color: var(--terracotta);
+  font-family: Georgia, serif;
+  font-size: 12px;
+  letter-spacing: .22em;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  color: var(--brown);
+  font-family: Georgia, "Yu Mincho", serif;
+  font-weight: 500;
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1.5;
+  letter-spacing: .09em;
+}
+
+.section-description {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 14px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+/* =========================
+   SAMPLE NOTICE
+========================= */
+.notice {
+  background: #454b3d;
+  color: #f8f4e9;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: .08em;
+  padding: 7px 12px;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(247, 244, 236, .96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(89, 70, 56, .1);
+}
+
+.header-inner {
+  width: min(1200px, calc(100% - 40px));
+  min-height: 82px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--brown);
+  line-height: 1.3;
+}
+
+.logo-main {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  letter-spacing: .12em;
+}
+
+.logo-sub {
+  font-size: 9px;
+  letter-spacing: .24em;
+  color: var(--muted);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+}
+
+.nav a {
+  font-size: 11px;
+  color: var(--brown);
+  transition: color .2s;
+}
+
+.nav a:hover {
+  color: var(--terracotta);
+}
+
+.nav .nav-reserve {
+  background: var(--green);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 30px;
+}
+
+.nav .nav-reserve:hover {
+  background: var(--green-dark);
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--brown);
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  position: relative;
+  min-height: 650px;
+  height: min(760px, calc(100vh - 110px));
+  overflow: hidden;
+  background: #655d4d;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(31, 35, 27, .68) 0%,
+      rgba(31, 35, 27, .38) 48%,
+      rgba(31, 35, 27, .05) 100%
+    );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  width: min(1120px, calc(100% - 44px));
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: white;
+  padding: 50px 0;
+}
+
+.hero-eyebrow {
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: .25em;
+  margin-bottom: 27px;
+  color: #e7d9c2;
+}
+
+.hero h1 {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-weight: 400;
+  font-size: clamp(29px, 5vw, 54px);
+  line-height: 1.8;
+  letter-spacing: .12em;
+  margin-bottom: 22px;
+}
+
+.hero-description {
+  font-size: 13px;
+  line-height: 2.4;
+  color: rgba(255,255,255,.88);
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 38px;
+  padding: 14px 30px;
+  background: var(--terracotta);
+  border-radius: 40px;
+  color: white;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.hero-button:hover {
+  background: #9e5d47;
+  transform: translateY(-3px);
+}
+
+.hero-button span {
+  font-size: 17px;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+.intro {
+  padding: 95px 0 105px;
+  text-align: center;
+  background: var(--white);
+}
+
+.intro-ornament {
+  color: var(--terracotta);
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.intro h2 {
+  font-family: "Yu Mincho", serif;
+  font-size: clamp(21px, 3.5vw, 31px);
+  font-weight: 400;
+  color: var(--brown);
+  line-height: 1.9;
+  letter-spacing: .1em;
+}
+
+.intro p {
+  max-width: 610px;
+  margin: 23px auto 0;
+  padding: 0 12px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 2.4;
+}
+
+/* =========================
+   FEATURES
+========================= */
+.features {
+  background: var(--ivory);
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.feature-card {
+  background: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform .3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-image {
+  height: 255px;
+  overflow: hidden;
+}
+
+.feature-image img {
+  height: 100%;
+  transition: transform .6s;
+}
+
+.feature-card:hover .feature-image img {
+  transform: scale(1.04);
+}
+
+.feature-content {
+  padding: 26px 24px 32px;
+}
+
+.feature-number {
+  color: var(--terracotta);
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: .15em;
+}
+
+.feature-content h3 {
+  color: var(--brown);
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.feature-content p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 2.2;
+}
+
+/* =========================
+   CONCEPT BANNER
+========================= */
+.concept {
+  position: relative;
+  background: var(--green);
+  color: white;
+  padding: 82px 20px;
+  text-align: center;
+}
+
+.concept-inner {
+  max-width: 730px;
+  margin: auto;
+}
+
+.concept-label {
+  font-family: Georgia, serif;
+  color: #d9c6a8;
+  font-size: 12px;
+  letter-spacing: .25em;
+}
+
+.concept h2 {
+  font-family: "Yu Mincho", serif;
+  font-size: clamp(23px, 3.8vw, 34px);
+  font-weight: 400;
+  line-height: 1.9;
+  margin: 22px 0;
+  letter-spacing: .12em;
+}
+
+.concept p {
+  font-size: 13px;
+  color: rgba(255,255,255,.8);
+  line-height: 2.5;
+}
+
+/* =========================
+   MENU
+========================= */
+.menu-section {
+  background: #f1ede3;
+}
+
+.menu-wrap {
+  max-width: 790px;
+  margin: auto;
+}
+
+.menu-category {
+  margin-bottom: 35px;
+  background: var(--white);
+  border-radius: 8px;
+  padding: 30px 36px;
+  box-shadow: 0 6px 25px rgba(67,53,39,.04);
+}
+
+.menu-category h3 {
+  font-family: "Yu Mincho", serif;
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--green);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+  margin-bottom: 12px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px dashed #e4ded2;
+  font-size: 13px;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item-name {
+  color: var(--brown);
+}
+
+.menu-item-price {
+  white-space: nowrap;
+  color: var(--brown);
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.menu-note {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 22px;
+  text-align: center;
+}
+
+/* =========================
+   STYLIST
+========================= */
+.stylist {
+  background: var(--white);
+}
+
+.stylist-inner {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.stylist-photo {
+  height: 390px;
+  border-radius: 140px 140px 8px 8px;
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.stylist-photo img {
+  height: 100%;
+}
+
+.stylist-name {
+  color: var(--brown);
+  font-family: "Yu Mincho", serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin: 8px 0 20px;
+}
+
+.stylist-name small {
+  font-family: sans-serif;
+  font-size: 11px;
+  margin-left: 10px;
+  color: var(--muted);
+}
+
+.stylist-message {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 2.4;
+}
+
+.stylist-caption {
+  color: var(--terracotta);
+  font-size: 11px;
+  letter-spacing: .15em;
+}
+
+/* =========================
+   SALON INFORMATION
+========================= */
+.access {
+  background: var(--ivory);
+}
+
+.access-inner {
+  max-width: 850px;
+  margin: auto;
+}
+
+.info-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  background: var(--white);
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.info-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  color: var(--terracotta);
+  font-size: 10px;
+  letter-spacing: .1em;
+}
+
+.info-value {
+  color: var(--brown);
+}
+
+.access-message {
+  margin-top: 24px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* =========================
+   RESERVATION
+========================= */
+.reservation {
+  background: #eae5d9;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.reservation h2 {
+  font-family: "Yu Mincho", serif;
+  font-size: clamp(23px, 4vw, 33px);
+  font-weight: 400;
+  color: var(--brown);
+  line-height: 1.8;
+}
+
+.reservation p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 17px 0 30px;
+  line-height: 2.2;
+}
+
+.reservation-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.reserve-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-width: 210px;
+  padding: 15px 25px;
+  border-radius: 40px;
+  color: white;
+  font-size: 12px;
+  transition: .3s;
+}
+
+.reserve-button:hover {
+  transform: translateY(-3px);
+  filter: brightness(.92);
+}
+
+.line-button {
+  background: #617e59;
+}
+
+.web-button {
+  background: var(--terracotta);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background: #383e34;
+  color: #eee9dc;
+  padding: 55px 20px 25px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  letter-spacing: .13em;
+}
+
+.footer-sub {
+  color: #c6bca9;
+  font-size: 9px;
+  letter-spacing: .24em;
+  margin-top: 5px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 30px 0;
+}
+
+.footer-links a {
+  font-size: 11px;
+  color: #ded7c8;
+}
+
+.footer-copy {
+  border-top: 1px solid rgba(255,255,255,.15);
+  padding-top: 22px;
+  font-size: 10px;
+  color: #aaa99c;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 850px) {
+  .nav {
+    gap: 16px;
+  }
+
+  .nav a {
+    font-size: 10px;
+  }
+
+  .feature-list {
+    gap: 18px;
+  }
+
+  .feature-image {
+    height: 210px;
+  }
+
+  .stylist-inner {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 650px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .section {
+    padding: 72px 0;
+  }
+
+  .header-inner {
+    min-height: 70px;
+  }
+
+  .logo-main {
+    font-size: 20px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    padding: 22px 25px 28px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    box-shadow: 0 12px 20px rgba(0,0,0,.08);
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .nav a {
+    font-size: 13px;
+    padding: 12px 5px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav .nav-reserve {
+    margin-top: 12px;
+    text-align: center;
+    border: none;
+  }
+
+  .hero {
+    height: 630px;
+    min-height: 560px;
+    max-height: 750px;
+  }
+
+  .hero-image {
+    object-position: 60% center;
+  }
+
+  .hero::after {
+    background: linear-gradient(
+      90deg,
+      rgba(31,35,27,.65),
+      rgba(31,35,27,.22)
+    );
+  }
+
+  .hero-content {
+    width: calc(100% - 40px);
+    padding: 35px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(27px, 7vw, 36px);
+  }
+
+  .hero-description {
+    font-size: 11px;
+  }
+
+  .intro {
+    padding: 72px 0;
+  }
+
+  .intro p {
+    font-size: 12px;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .feature-list {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .feature-image {
+    height: 230px;
+  }
+
+  .feature-content {
+    padding: 22px 22px 26px;
+  }
+
+  .concept {
+    padding: 68px 20px;
+  }
+
+  .concept p {
+    font-size: 12px;
+  }
+
+  .menu-category {
+    padding: 23px 20px;
+    margin-bottom: 22px;
+  }
+
+  .menu-item {
+    font-size: 12px;
+  }
+
+  .menu-item-price {
+    font-size: 15px;
+  }
+
+  .stylist-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 450px;
+  }
+
+  .stylist-photo {
+    height: 330px;
+    width: 75%;
+    margin: auto;
+    border-radius: 150px 150px 8px 8px;
+  }
+
+  .stylist-message {
+    font-size: 12px;
+  }
+
+  .info-box {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 25px 22px;
+  }
+
+  .reservation {
+    padding: 72px 18px;
+  }
+
+  .reservation-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .reserve-button {
+    width: min(100%, 300px);
+  }
+
+  .footer-links {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+  }
+
+  .menu-item {
+    gap: 8px;
+  }
+
+  .menu-category {
+    padding: 20px 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SAMPLE NOTICE -->
+<div class="notice">
+  ※こちらはNOVALIS WEB STUDIOの制作サンプル（架空店舗）です
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+
+    <a href="#top" class="logo">
+      <div class="logo-main">LUCE</div>
+      <div class="logo-sub">HAIR & RELAXATION</div>
+    </a>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="メニューを開く"
+      aria-expanded="false"
+    >☰</button>
+
+    <nav class="nav" id="nav">
+      <a href="#concept">CONCEPT</a>
+      <a href="#features">FEATURE</a>
+      <a href="#menu">MENU</a>
+      <a href="#stylist">STYLIST</a>
+      <a href="#access">ACCESS</a>
+      <a href="#reservation" class="nav-reserve">ご予約はこちら</a>
+    </nav>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="top">
+
+  <img
+    src="hero.jpeg"
+    alt="温かみのあるナチュラルなプライベートサロン"
+    class="hero-image"
+  >
+
+  <div class="hero-content">
+
+    <div class="hero-eyebrow">
+      A LITTLE MOMENT JUST FOR YOU
+    </div>
+
+    <h1>
+      お気に入りのカフェで<br>
+      過ごすように。
+    </h1>
+
+    <p class="hero-description">
+      髪と心が、ゆっくり整う場所。<br>
+      日常から少し離れて、自分らしい美しさと出会う時間を。
+    </p>
+
+    <a href="#reservation" class="hero-button">
+      サロンのご予約 <span>→</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="intro" id="concept">
+  <div class="container">
+
+    <div class="intro-ornament">✳</div>
+
+    <span class="section-label">OUR CONCEPT</span>
+
+    <h2>
+      忙しい毎日に、<br>
+      ほんの少しの余白を。
+    </h2>
+
+    <p>
+      LUCE（ルーチェ）は、イタリア語で「光」を意味する言葉。
+      訪れるたびに、少しだけ気持ちが軽くなる。
+      そんな場所でありたいと考えています。<br>
+      木の香り、植物の緑、ゆったり流れる時間。
+      髪を整えるだけではない、あなただけの特別なひとときを。
+    </p>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section features" id="features">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">OUR COMMITMENT</span>
+      <h2 class="section-title">LUCEの3つのこだわり</h2>
+      <p class="section-description">
+        心地よい時間と、丁寧な仕事を大切にしています。
+      </p>
+    </div>
+
+    <div class="feature-list">
+
+      <!-- FEATURE 1 -->
+      <article class="feature-card">
+        <div class="feature-image">
+          <img
+            src="sub1.jpeg"
+            alt="丁寧なカウンセリングのイメージ"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="feature-content">
+          <span class="feature-number">01 / COUNSELING</span>
+          <h3>マンツーマンの<br>丁寧なカウンセリング</h3>
+          <p>
+            最初のご相談から仕上げまで、一人のスタイリストが担当。
+            髪のお悩みや理想のスタイルをじっくりお聞きし、
+            あなたにぴったりのヘアスタイルをご提案します。
+          </p>
+        </div>
+      </article>
+
+      <!-- FEATURE 2 -->
+      <article class="feature-card">
+        <div class="feature-image">
+          <img
+            src="sub2.jpeg"
+            alt="オーガニックヘアケアのイメージ"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="feature-content">
+          <span class="feature-number">02 / ORGANIC CARE</span>
+          <h3>髪と頭皮にやさしい<br>オーガニックケア</h3>
+          <p>
+            髪や頭皮への負担に配慮した薬剤とケアアイテムを使用。
+            うるおいと手触りを大切にしながら、
+            毎日のお手入れが楽しくなる髪へ導きます。
+          </p>
+        </div>
+      </article>
+
+      <!-- FEATURE 3 -->
+      <article class="feature-card">
+        <div class="feature-image">
+          <img
+            src="sub3.jpeg"
+            alt="木の温もりと植物に囲まれたサロン空間"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="feature-content">
+          <span class="feature-number">03 / RELAXATION</span>
+          <h3>木の温もりと緑に囲まれた<br>癒やしの空間</h3>
+          <p>
+            古材の家具や観葉植物に囲まれた、落ち着きのある空間。
+            お気に入りのカフェで過ごすように、
+            日常を忘れてゆったりとおくつろぎください。
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONCEPT BANNER -->
+<section class="concept">
+  <div class="concept-inner">
+
+    <span class="concept-label">A PLACE TO BE YOURSELF</span>
+
+    <h2>
+      いつもの自分に、<br>
+      ちょっとしたご褒美を。
+    </h2>
+
+    <p>
+      ヘアスタイルが変わると、気持ちもちょっと前向きになる。<br>
+      そんな小さな変化を、ひとつひとつ大切に。<br>
+      LUCEは、あなたの日常に寄り添うサロンです。
+    </p>
+
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section menu-section" id="menu">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">MENU & PRICE</span>
+      <h2 class="section-title">メニュー・料金</h2>
+      <p class="section-description">
+        一人ひとりに合わせた施術をご提案いたします。
+      </p>
+    </div>
+
+    <div class="menu-wrap">
+
+      <!-- CUT -->
+      <div class="menu-category">
+        <h3>✳ CUT</h3>
+
+        <div class="menu-item">
+          <span class="menu-item-name">カット（シャンプー・ブロー込）</span>
+          <span class="menu-item-price">¥5,500</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">大学生・専門学生カット</span>
+          <span class="menu-item-price">¥4,400</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">中高生カット</span>
+          <span class="menu-item-price">¥3,850</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">前髪カット</span>
+          <span class="menu-item-price">¥1,100</span>
+        </div>
+      </div>
+
+      <!-- COLOR -->
+      <div class="menu-category">
+        <h3>✳ COLOR</h3>
+
+        <div class="menu-item">
+          <span class="menu-item-name">リタッチカラー</span>
+          <span class="menu-item-price">¥5,500</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">フルカラー</span>
+          <span class="menu-item-price">¥7,700〜</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">オーガニックカラー</span>
+          <span class="menu-item-price">¥8,800〜</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">ハイライト・デザインカラー</span>
+          <span class="menu-item-price">¥11,000〜</span>
+        </div>
+      </div>
+
+      <!-- TREATMENT -->
+      <div class="menu-category">
+        <h3>✳ TREATMENT</h3>
+
+        <div class="menu-item">
+          <span class="menu-item-name">クイックトリートメント</span>
+          <span class="menu-item-price">¥2,200</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">オーガニックトリートメント</span>
+          <span class="menu-item-price">¥3,850</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">プレミアム集中ケア</span>
+          <span class="menu-item-price">¥5,500</span>
+        </div>
+      </div>
+
+      <!-- OTHER -->
+      <div class="menu-category">
+        <h3>✳ OTHER</h3>
+
+        <div class="menu-item">
+          <span class="menu-item-name">ヘッドスパ（30分）</span>
+          <span class="menu-item-price">¥4,400</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">ヘッドスパ（45分）</span>
+          <span class="menu-item-price">¥5,500</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-item-name">シャンプー・ブロー</span>
+          <span class="menu-item-price">¥2,750</span>
+        </div>
+      </div>
+
+      <p class="menu-note">
+        ※表示価格はすべて税込です。<br>
+        ※髪の長さや施術内容によって追加料金が発生する場合がございます。<br>
+        ※メニューの組み合わせについてはお気軽にご相談ください。
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- STYLIST -->
+<section class="section stylist" id="stylist">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">OUR STYLIST</span>
+      <h2 class="section-title">スタイリスト紹介</h2>
+    </div>
+
+    <div class="stylist-inner">
+
+      <div class="stylist-photo">
+        <img
+          src="sub3.jpeg"
+          alt="サロンのナチュラルな雰囲気"
+          loading="lazy"
+        >
+      </div>
+
+      <div class="stylist-text">
+
+        <span class="stylist-caption">OWNER / HAIR STYLIST</span>
+
+        <h3 class="stylist-name">
+          佐藤 美咲
+          <small>Misaki Sato</small>
+        </h3>
+
+        <p class="stylist-message">
+          はじめまして。LUCEオーナーの佐藤です。<br><br>
+
+          美容室に来る時間が、ただ髪を整えるだけでなく、
+          自分自身を大切にする時間になってほしい。
+          そんな想いで、小さなプライベートサロンを始めました。<br><br>
+
+          お客様一人ひとりとの会話を大切に、
+          気軽に何でも相談していただける存在でありたいと思っています。<br><br>
+
+          お気に入りのカフェに立ち寄るような気持ちで、
+          ぜひ遊びにいらしてください。
+        </p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section class="section access" id="access">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">SALON INFORMATION</span>
+      <h2 class="section-title">サロン情報・アクセス</h2>
+      <p class="section-description">
+        皆さまのご来店を心よりお待ちしております。
+      </p>
+    </div>
+
+    <div class="access-inner">
+
+      <div class="info-box">
+
+        <div>
+
+          <div class="info-row">
+            <span class="info-label">SALON NAME</span>
+            <span class="info-value">
+              HAIR & RELAXATION LUCE
+            </span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">ADDRESS</span>
+            <span class="info-value">
+              東京都世田谷区〇〇 1-2-3<br>
+              LUCEビル 1F
+            </span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">ACCESS</span>
+            <span class="info-value">
+              〇〇駅より徒歩5分
+            </span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">TEL</span>
+            <span class="info-value">
+              03-0000-0000
+            </span>
+          </div>
+
+        </div>
+
+        <div>
+
+          <div class="info-row">
+            <span class="info-label">OPENING HOURS</span>
+            <span class="info-value">
+              10:00〜19:00
+            </span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">LAST ORDER</span>
+            <span class="info-value">
+              カット 18:00<br>
+              カラー・パーマ 17:00
+            </span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">CLOSED</span>
+            <span class="info-value">
+              毎週火曜日・第2、第4水曜日
+            </span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">PAYMENT</span>
+            <span class="info-value">
+              現金・クレジットカード・各種QR決済
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="access-message">
+        ※住所・電話番号・営業時間等は架空のサンプル情報です。
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation" id="reservation">
+  <span class="section-label">RESERVATION</span>
+
+  <h2>
+    あなたの毎日に、<br>
+    小さなご褒美を。
+  </h2>
+
+  <p>
+    ご予約・お問い合わせはこちらから。<br>
+    初めてのお客様も、お気軽にご連絡ください。
+  </p>
+
+  <div class="reservation-buttons">
+
+    <a href="#reservation" class="reserve-button line-button">
+      LINEで予約・お問い合わせ <span>→</span>
+    </a>
+
+    <a href="mailto:info@example.com" class="reserve-button web-button">
+      WEB予約・お問い合わせ <span>→</span>
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-logo">LUCE</div>
+  <div class="footer-sub">HAIR & RELAXATION</div>
+
+  <div class="footer-links">
+    <a href="#concept">CONCEPT</a>
+    <a href="#features">FEATURE</a>
+    <a href="#menu">MENU</a>
+    <a href="#stylist">STYLIST</a>
+    <a href="#access">ACCESS</a>
+    <a href="#reservation">RESERVATION</a>
+  </div>
+
+  <div class="footer-copy">
+    © 2026 HAIR & RELAXATION LUCE. All Rights Reserved.
+    <br>
+    <span>Designed by NOVALIS WEB STUDIO</span>
+  </div>
+
+</footer>
+
+<!-- MOBILE MENU SCRIPT -->
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const nav = document.getElementById("nav");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = nav.classList.toggle("active");
+
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = isOpen ? "×" : "☰";
+});
+
+nav.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "☰";
+  });
+});
+</script>
+
+</body>
+</html>
